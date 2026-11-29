@@ -1,0 +1,31 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 运行期生成的数据（可由程序重建，不入库）
+data/*.db
+data/*.db-wal
+data/*.db-shm
+artifacts/*
+!artifacts/.gitkeep
+
+# 本地备份文件
+*.bak
+
+# 测试临时产物（由脚本重建）
+.testtmp/
+poc/data/*.obj
+poc/out/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# WorkBuddy 本地会话数据
+.workbuddy/
